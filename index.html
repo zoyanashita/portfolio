@@ -60,7 +60,7 @@
                     <p class="hero__lede">
                         I'm an undergraduate HCI researcher at the University of Maryland building capture and rendering systems for
                         embodied interaction that adapt to the people using them, prioritizing what they perceive over
-                        pixel-level accuracy. My research spans HCI, computer vision, and immersive media design. 
+                        pixel-level accuracy. My research spans HCI, computer vision, and immersive media design.
                     </p>
 
                     <ul class="hero__links">
@@ -234,6 +234,71 @@
                                                 </div>
                                             </dl>
                                             <p class="project__status">First-author manuscript currently under review.</p>
+                                        </div>
+                                    </article>
+                                </li>
+
+                                <!-- Zephora (Technica 2026) -->
+                                <li class="splide__slide">
+                                    <article class="project">
+                                        <div class="project__media">
+                                            <img src="assets/images/after-tabs-cities-desktop.png"
+                                                alt="Zephora's 'Your Cities' view: saved city cards with live PM2.5 readings, EPA air quality colors, sensor maps, and one-year charts"
+                                                loading="lazy">
+                                        </div>
+                                        <div class="project__body">
+                                            <p class="project__lens">Hackathon winner</p>
+                                            <p class="project__context">Winner, Best Use of Tiger Data (MLH), Technica 2026</p>
+                                            <h3 class="project__title">Zephora: your air, at a glance</h3>
+                                            <p class="project__summary">Air pollution is the #2 risk factor for death worldwide, and you usually can't see it. Zephora turns live readings from community air sensors into something people will actually check: save your cities to see their current PM2.5, a year of history, and an email when the air turns unhealthy.</p>
+                                            <div class="project__pipeline" role="group" aria-label="How Zephora works">
+                                                <div class="pipeline__lane">
+                                                    <span class="pipeline__label">Data</span>
+                                                    <ol class="pipeline__steps">
+                                                        <li>Community sensors</li>
+                                                        <li>Hypertables</li>
+                                                        <li>Continuous aggregates</li>
+                                                    </ol>
+                                                </div>
+                                                <div class="pipeline__lane">
+                                                    <span class="pipeline__label">People</span>
+                                                    <ol class="pipeline__steps">
+                                                        <li>Saved cities</li>
+                                                        <li>Charts and map</li>
+                                                        <li>Email alerts</li>
+                                                    </ol>
+                                                </div>
+                                            </div>
+                                            <dl class="project__facts">
+                                                <div>
+                                                    <dt>My role</dt>
+                                                    <dd>I set up our Tiger Cloud (PostgreSQL + TimescaleDB) database and data pipeline, finding active outdoor sensors and building the continuous aggregates behind our charts. I also led the UI/UX and wrote our README and design documentation.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Design decisions</dt>
+                                                    <dd>Our first layout put saved cities at the bottom of the page. After reviewing usability research, I moved them into a default "Your cities" tab, and gave every EPA color a darker text shade so the interface meets WCAG contrast standards.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Result</dt>
+                                                    <dd>Our first Washington, DC load pulled 96 active sensors and 367,209 readings in one week, and the continuous aggregates matched calculations from the raw data exactly.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Working with AI</dt>
+                                                    <dd>It was my first time using PostgreSQL. I used Claude as a coding partner, tested everything against our live database, and our README discloses exactly how we used it.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Tools</dt>
+                                                    <dd>PostgreSQL, TimescaleDB, Python, Flask, Leaflet, D3</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Timeline</dt>
+                                                    <dd>October 2026, team project</dd>
+                                                </div>
+                                            </dl>
+                                            <!-- TODO: replace YOUR-GITHUB-REPO-URL (two places) with the Zephora repo link -->
+                                            <ul class="project__links">
+                                                <li><a href="https://github.com/AnnaGustafson2/Zephora" target="_blank" rel="noopener">GitHub</a></li>                                            
+                                            </ul>
                                         </div>
                                     </article>
                                 </li>
@@ -772,6 +837,7 @@
                         </ul>
                         <h3 class="recognition__head recognition__head--spaced">Honors</h3>
                         <ul class="recognition__list">
+                            <li class="rec"><h4 class="rec__title">Best Use of Tiger Data (MLH)</h4><p class="rec__meta">Technica 2026, for Zephora, a real-time air quality tracker</p><span class="rec__date">October 2026</span></li>
                             <li class="rec"><h4 class="rec__title">Selected Student Speaker</h4><p class="rec__meta">Immersive Media Design Senior Capstone Exhibition. Chosen from the junior class for demonstrated departmental leadership.</p><span class="rec__date">Spring 2026</span></li>
                             <li class="rec"><h4 class="rec__title">Dean's List</h4><p class="rec__meta">College of Computer, Mathematical, and Natural Sciences and College of Arts and Humanities</p><span class="rec__date">Spring 2025, Fall 2025, Spring 2026</span></li>
                         </ul>
