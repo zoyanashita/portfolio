@@ -4,1243 +4,560 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Zoya Rahman — HCI, Computer Vision, Research & Design</title>
+    <title>Zoya Rahman — HCI and Computer Vision Research</title>
     <meta name="description"
-        content="Zoya Rahman studies Computer Science and Immersive Media Design at the University of Maryland, researching HCI, computer vision, and computational biology.">
+        content="Zoya Rahman is an undergraduate researcher at the University of Maryland working on human-aligned 3D capture and rendering for embodied interaction, at the intersection of HCI and computer vision.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide-core.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body id="top">
+<body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- ============ NAV ============ -->
-    <header class="site-header">
-        <nav class="nav wrap" aria-label="Main">
-            <a class="nav__brand" href="#top">Zoya Rahman</a>
-
-            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navLinks">
-                <span class="visually-hidden">Menu</span>
-                <span class="nav__toggle-bar"></span>
-            </button>
-
-            <ul class="nav__links" id="navLinks">
-                <li><a href="#about">About</a></li>
-                <li><a href="#work">Work</a></li>
-                <!-- <li><a href="#publications">Papers</a></li> (papers are in the combined section for now) -->
-                <li><a href="#initiatives">Leadership</a></li>
-                <li><a href="#honors">Papers &amp; Honors</a></li>
-                <li><a href="#art">Art</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a class="nav__cv" href="assets/Zoya_Rahman_CV.pdf" target="_blank" rel="noopener">CV</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="main">
-
-        <!-- ============ HERO ============ -->
-        <section class="hero">
-            <div class="wrap hero__grid">
-                <div class="hero__text">
-                    <h1 class="hero__name">
-                        <span class="hero__solid">Zoya</span>
-                        <span class="hero__solid">Rahman</span>
-                        <span class="hero__echo" aria-hidden="true">Rahman</span>
-                        <span class="hero__echo hero__echo--2" aria-hidden="true">Rahman</span>
-                    </h1>
-
-                    <p class="hero__lede">
-                        I'm an undergraduate researcher at the University of Maryland working toward capture and
-                        rendering systems for
-                        embodied interaction that adapt to the people using them, prioritizing what they perceive over
-                        pixel-level accuracy. My research spans HCI, computer vision, and immersive media design.
-                    </p>
-
-                    <ul class="hero__links">
-                        <li><a href="https://github.com/zoyanashita" target="_blank" rel="noopener">GitHub</a></li>
-                        <li><a href="https://www.linkedin.com/in/zoya-rahman-dmv" target="_blank"
-                                rel="noopener">LinkedIn</a></li>
-                        <li><a href="mailto:rahmanzn2016@gmail.com">Email</a></li>
-                    </ul>
-                </div>
-
-                <figure class="hero__portrait">
-                    <img src="assets/images/headshot-1600.jpg"
-                        srcset="assets/images/headshot-900.jpg 900w, assets/images/headshot-1600.jpg 1600w"
-                        sizes="(max-width: 860px) 100vw, 55vw" alt="Portrait of Zoya Rahman" width="1600" height="1067"
-                        fetchpriority="high">
-                </figure>
-            </div>
-        </section>
-
-        <!-- ============ ABOUT ============ -->
-        <section id="about" class="section about">
-            <div class="wrap about__grid">
-                <div class="about__bio">
-                    <h2 class="section-title">About</h2>
-                    <p>
-                        I'm completing a B.S. in Computer Science (Data Science concentration) and a B.A. in Immersive
-                        Media Design at the University of Maryland, graduating in May 2027.
-                    </p>
-                    <p>
-                        Today's sensing and reconstruction systems optimize for pixel-level accuracy, but embodied
-                        interaction depends on what people actually notice and attend to. I want to build 3D
-                        reconstruction and rendering systems for XR and telepresence that adapt to the sensed state of
-                        the person using them and optimize for human perception, spending fidelity only where it
-                        matters.
-                    </p>
-                    <p>
-                        That question came from the space between my two majors: a project I expected to be a
-                        straightforward reconstruction photobooth instead showed me where human and machine perception
-                        diverge. I plan to pursue a PhD to follow it fully, and to keep widening access to
-                        creative-technical work, through cheaper capture tools and by mentoring students entering the
-                        field.
-                    </p>
-
-                    <h3 class="about__subhead">Research interests</h3>
-                    <ul class="tag-list">
-                        <li>Human–computer interaction</li>
-                        <li>Computer vision</li>
-                        <li>Human perception</li>
-                        <li>3D reconstruction</li>
-                        <li>Representation learning</li>
-                        <li>Computational imaging</li>
-                    </ul>
-                    <!-- SKILLS (hidden for now)
-                    <h3 class="about__subhead">Skills</h3>
-                    <dl class="skills">
-                        <div>
-                            <dt>Programming</dt>
-                            <dd>Python, Java, C, C#, HTML/CSS, Git</dd>
-                        </div>
-                        <div>
-                            <dt>Machine learning</dt>
-                            <dd>PyTorch, CNNs, autoencoders, spatiotemporal models, statistical evaluation, HPC clusters</dd>
-                        </div>
-                        <div>
-                            <dt>Vision &amp; 3D</dt>
-                            <dd>Gaussian Splatting, MediaPipe, photogrammetry, depth sensing, hyperspectral imagery, CT imaging</dd>
-                        </div>
-                        <div>
-                            <dt>XR &amp; fabrication</dt>
-                            <dd>Unity, Unreal Engine, Meta Quest 2 &amp; 3, hand tracking, TouchDesigner, Blender, SolidWorks, Autodesk Fusion, CNC fabrication, physical computing</dd>
-                        </div>
-                        <div>
-                            <dt>Research methods</dt>
-                            <dd>Human-subjects studies, pilot testing, user testing, eye tracking, physiological sensing</dd>
-                        </div>
-                        <div>
-                            <dt>Design</dt>
-                            <dd>Figma, Adobe Illustrator, Procreate, Canva</dd>
-                        </div>
-                    </dl>
+    <!-- ============ HEADER: photo + name + links ============ -->
+    <header class="masthead">
+        <div class="container masthead__grid">
+            <a class="masthead__photo" href="index.html">
+                <img src="assets/images/headshot-900.jpg" alt="Portrait of Zoya Rahman" width="900" height="600">
+            </a>
+            <div class="masthead__id">
+                <h1 class="masthead__name"><span>Zoya</span> Rahman</h1>
+                <p class="masthead__role">Undergraduate Researcher · Computer Science &amp; Immersive Media Design ·
+                    University of Maryland, College Park</p>
+                <ul class="pills">
+                    <li><a href="mailto:rahmanzn2016@gmail.com">Email</a></li>
+                    <li><a href="assets/Zoya_Rahman_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+                    <li><a href="https://github.com/zoyanashita" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/zoya-rahman-dmv" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <!-- TODO: uncomment once your Google Scholar profile exists
+                    <li><a href="https://scholar.google.com/citations?user=YOUR-ID" target="_blank" rel="noopener">Google Scholar</a></li>
                     -->
-                </div>
-
-                <aside class="about__now" aria-labelledby="nowTitle">
-                    <h3 class="about__subhead" id="nowTitle">Current activities <span class="nowrap">(Fall 2026)</span>
-                    </h3>
-                    <ul class="now-list">
-                        <li>
-                            <strong>Undergraduate Research Assistant</strong>
-                            Embodied Dynamics Laboratory, with Dr. Jun Nishida
-                        </li>
-                        <li>
-                            <strong>Independent Researcher</strong>
-                            Iceberg 3D reconstruction, with Prof. Cy Keener
-                        </li>
-                        <li>
-                            <strong>Undergraduate Research Assistant</strong>
-                            Protein structure representation learning, FAIR Lab, with Dr. Fardina F. Alam
-                        </li>
-                        <li>
-                            <strong>Peer Advisor</strong>
-                            Immersive Media Design Undergraduate Administrative Services
-                        </li>
-                        <li>
-                            <strong>Co-Director of Design</strong>
-                            Association for Women in Computing at UMD
-                        </li>
-                        <li>
-                            <strong>Co-President</strong>
-                            IMMERSE: Immersive Media Makers Exploring Reality, Simulation, and Experience
-                        </li>
-                    </ul>
-                </aside>
-            </div>
-        </section>
-
-        <!-- ============ WORK (two tabs, one carousel each) ============ -->
-        <section id="work" class="section work">
-            <div class="wrap">
-                <div class="work__head">
-                    <h2 class="section-title">Selected work</h2>
-
-                    <div class="tabs" role="tablist" aria-label="Type of work">
-                        <button class="tab" role="tab" id="tab-research" aria-controls="panel-research"
-                            aria-selected="true">Research &amp; CS</button>
-                        <button class="tab" role="tab" id="tab-design" aria-controls="panel-design"
-                            aria-selected="false" tabindex="-1">Design &amp; immersive</button>
-                    </div>
-                </div>
-
-                <!--
-                  HOW TO EDIT A PROJECT
-                  Each project is one <li class="splide__slide">. Replace every <span class="todo">…</span>
-                  with real text (they show a dashed underline so you can't miss them — search for "todo").
-                  To add an image: replace the <div class="media-ph"> with
-                  <img src="assets/images/your-file.jpg" alt="Describe the image">
-                -->
-
-                <!-- ---------- RESEARCH & CS ---------- -->
-                <div class="tab-panel" role="tabpanel" id="panel-research" aria-labelledby="tab-research">
-                    <p class="tab-panel__intro">Research positions and technical projects featuring my role in each.</p>
-
-                    <div class="splide project-splide" aria-label="Research and computer science projects">
-                        <div class="splide__track">
-                            <ul class="splide__list">
-
-                                <!-- PACE satellite plankton project -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/SURC Poster Presentation.png"
-                                                alt="SURC Poster Presentation" loading="lazy">
-                                            <p class="project__credit">Figure: Pipeline of PACE OCI data input for
-                                                plankton bloom estimation and classification, made in Illustrator by me.
-                                            </p>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__lens">Initiative</p>
-                                            <p class="project__context">Undergraduate research project leader, advised
-                                                by Dr. Myungin Lee</p>
-                                            <h3 class="project__title">Deep learning for plankton estimation from
-                                                satellite imagery</h3>
-                                            <p class="project__summary">Shipboard instruments measure plankton one point
-                                                at a time, while NASA's PACE satellite observes the entire ocean
-                                                surface. I proposed and led a project estimating plankton bloom biomass
-                                                and community composition from hyperspectral satellite imagery and
-                                                in-situ ocean data.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>The change I made</dt>
-                                                    <dd>The project began as visualization work on NASA's PACE data.
-                                                        Because I already had independent research experience, I was
-                                                        encouraged to branch off, and I redirected it toward deep
-                                                        learning: estimating plankton directly from the satellite
-                                                        imagery.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>Project lead and first author. I designed compact spatiotemporal
-                                                        CNN models for settings where paired satellite and in-situ
-                                                        examples are scarce, and grew the work from an independent study
-                                                        into a team project.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Approach</dt>
-                                                    <dd>A grouped evaluation protocol that keeps near-duplicate
-                                                        observations out of both training and test sets.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>January to September 2026</dd>
-                                                </div>
-                                            </dl>
-                                            <p class="project__status">First-author paper accepted to IEEE BigData 2026
-                                                Undergraduate and REU Consortium; <b>Best Paper Honorable Mention</b>.</p>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Embodied Dynamics Lab -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/EMD.jpeg" alt="Embodied Dynamics Lab photo"
-                                                loading="lazy">
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">Undergraduate research assistant, advised by Dr.
-                                                Jun Nishida</p>
-                                            <h3 class="project__title">Embodied Dynamics Laboratory</h3>
-                                            <p class="project__summary">The EmD Lab engineers on-body interfaces that
-                                                change how people perceive, learn, and share physical skills. I work on
-                                                three of its human-subjects studies.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>I build study software and experimental conditions in Unity (C#)
-                                                        for Meta Quest 3, including a blur-based view-filtering effect
-                                                        grounded in visual-attention research. I also fabricate study
-                                                        hardware in Autodesk Fusion, set up and pilot-test studies, run
-                                                        participant sessions, and help annotate and analyze the data.
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Wearable perception study</dt>
-                                                    <dd>A study of wearable displays that change what the wearer sees
-                                                        during a task, measured through physiological sensing and
-                                                        self-report.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Embodied skill study</dt>
-                                                    <dd>A study in preparation on how wearable sensing (eye, head, and
-                                                        wrist tracking) captures hesitation during skilled physical
-                                                        tasks.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Gaze interface study</dt>
-                                                    <dd>Model segmentation for device fabrication in Autodesk Fusion.
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Unity, C#, Meta Quest 3, Autodesk Fusion, eye tracking,
-                                                        physiological sensing (heart-rate variability, skin conductance)
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>August 2026 to present</dd>
-                                                </div>
-                                            </dl>
-                                            <ul class="project__links">
-                                                <li><a href="https://emd.cs.umd.edu/">Lab Website</a></li>
-                                            </ul>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Protein representation learning (FAIR Lab) -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/Fardina.png"
-                                                alt="Architecture diagram of SuperFoldAE, a supervised autoencoder for protein fold classification (S. Patre et al., 2025)"
-                                                loading="lazy">
-                                            <p class="project__credit">Figure: SuperFoldAE architecture, from S. Patre
-                                                et al., 2025, the lab's first published work in this line of research.
-                                            </p>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">Undergraduate research assistant, FAIR Lab,
-                                                advised by Dr. Fardina F. Alam</p>
-                                            <h3 class="project__title">Representation learning for protein structure
-                                            </h3>
-                                            <p class="project__summary">I study whether deep representations of protein
-                                                structure generalize to protein families never seen during training, a
-                                                central challenge for detecting distant evolutionary relationships
-                                                between proteins.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>I developed hybrid deep learning architectures for protein
-                                                        structure representation, evaluated how well they generalize
-                                                        using statistical testing, and reviewed literature to guide the
-                                                        team's model design. I also started a remote homology detection project from scratch, applying the team's methods to protein families the models never saw.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Approach</dt>
-                                                    <dd>Deep autoencoder models trained on protein structure data and
-                                                        evaluated on held-out protein families.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>PyTorch, public protein structure databases, UMD
-                                                        high-performance computing</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>September 2025 to present</dd>
-                                                </div>
-                                            </dl>
-                                            <p class="project__status">Co-first author on two papers accepted to CSBW
-                                                2026 (IEEE BIBM 2026), including the <b>Best Paper Award</b>.</p>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Zephora (Technica 2026) -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/after-tabs-cities-desktop.png"
-                                                alt="Zephora's 'Your Cities' view: saved city cards with live PM2.5 readings, EPA air quality colors, sensor maps, and one-year charts"
-                                                loading="lazy">
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__lens">Hackathon winner</p>
-                                            <p class="project__context">Winner, Best Use of Tiger Data (MLH), Technica
-                                                2026</p>
-                                            <h3 class="project__title">Zephora: your air, at a glance</h3>
-                                            <p class="project__summary">Air pollution is the #2 risk factor for death
-                                                worldwide, and you usually can't see it. Zephora turns live readings
-                                                from community air sensors into something people will actually check:
-                                                save your cities to see their current PM2.5, a year of history, and an
-                                                email when the air turns unhealthy.</p>
-                                            <div class="project__pipeline" role="group" aria-label="How Zephora works">
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Data</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Community sensors</li>
-                                                        <li>Hypertables</li>
-                                                        <li>Continuous aggregates</li>
-                                                    </ol>
-                                                </div>
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">People</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Saved cities</li>
-                                                        <li>Charts and map</li>
-                                                        <li>Email alerts</li>
-                                                    </ol>
-                                                </div>
-                                            </div>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>I set up our Tiger Cloud (PostgreSQL + TimescaleDB) database and
-                                                        data pipeline, finding active outdoor sensors and building the
-                                                        continuous aggregates behind our charts. I also led the UI/UX
-                                                        and wrote our README and design documentation.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Design decisions</dt>
-                                                    <dd>Our first layout put saved cities at the bottom of the page.
-                                                        After reviewing usability research, I moved them into a default
-                                                        "Your cities" tab, and gave every EPA color a darker text shade
-                                                        so the interface meets WCAG contrast standards.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Result</dt>
-                                                    <dd>Our first Washington, DC load pulled 96 active sensors and
-                                                        367,209 readings in one week, and the continuous aggregates
-                                                        matched calculations from the raw data exactly.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Working with AI</dt>
-                                                    <dd>It was my first time using PostgreSQL. I used Claude as a coding
-                                                        partner, tested everything against our live database, and our
-                                                        README discloses exactly how we used it.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>PostgreSQL, TimescaleDB, Python, Flask, Leaflet, D3</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>October 2026, team project</dd>
-                                                </div>
-                                            </dl>
-                                            <ul class="project__links">
-                                                <li><a href="https://github.com/AnnaGustafson2/Zephora" target="_blank"
-                                                        rel="noopener">GitHub</a></li>
-                                            </ul>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Cy Keener: iceberg reconstruction -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/iceberg.jpeg"
-                                                alt="Placeholder for iceberg reconstruction image" loading="lazy">
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__lens">Fundamentals</p>
-                                            <p class="project__context">Independent undergraduate research, advised by
-                                                Prof. Cy Keener</p>
-                                            <h3 class="project__title">Iceberg 3D reconstruction</h3>
-                                            <p class="project__summary">A feasibility study testing whether camera
-                                                imagery and sonar data that vessels already collect can support 3D
-                                                reconstruction of floating icebergs, without a dedicated capture
-                                                campaign.</p>
-                                            <div class="project__pipeline" role="group"
-                                                aria-label="How the iceberg reconstruction works">
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Imagery</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Vessel camera footage</li>
-                                                        <li>Preprocessing</li>
-                                                        <li>Photogrammetry and NeRF</li>
-                                                    </ol>
-                                                </div>
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Sonar</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Sonar data</li>
-                                                        <li>Preprocessing</li>
-                                                        <li>Alignment with imagery</li>
-                                                    </ol>
-                                                </div>
-                                            </div>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>Research question</dt>
-                                                    <dd>Can imagery and sonar that vessels already collect support 3D
-                                                        reconstruction of floating icebergs?</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Fundamentals</dt>
-                                                    <dd>Preprocessing and aligning the camera and sonar data: the
-                                                        groundwork every reconstruction method here depends on.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Approach</dt>
-                                                    <dd>I am reproducing a vessel-based underwater photogrammetry
-                                                        approach, and extending prior neural radiance field (NeRF) work
-                                                        on Arctic ice reconstruction.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>Independent researcher, advised by Prof. Cy Keener.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Photogrammetry, neural radiance fields, camera and sonar data
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>September 2026 to present</dd>
-                                                </div>
-                                            </dl>
-                                            <p class="project__status">In progress.</p>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- FDA internship (keep general)
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <div class="media-ph" role="img" aria-label="Placeholder for a generic medical imaging image">
-                                                A generic medical-imaging illustration (no FDA data, figures, or screenshots)
-                                            </div>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">Biomedical machine learning intern, U.S. Food and Drug Administration</p>
-                                            <h3 class="project__title">Machine learning for medical imaging</h3>
-                                            <p class="project__summary">A research internship evaluating machine learning models for medical imaging, working alongside PhD research scientists.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>I curated and processed imaging data, designed and ran experiments with full methodology documentation, and analyzed and presented results to the research team.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Python, Matplotlib</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>November 2024 to January 2025</dd>
-                                                </div>
-                                            </dl>
-                                        </div>
-                                    </article>
-                                </li> -->
-
-                                <!-- Student Success
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <div class="media-ph" role="img" aria-label="Placeholder for data science project screenshot">
-                                                Site screenshot
-                                            </div>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">CMSC 320, Introduction to Data Science</p>
-                                            <h3 class="project__title">Analyzing student success factors</h3>
-                                            <p class="project__summary">A machine learning model that predicts student success from performance-related features, trained on a real dataset from a professor's course roster. We published it as a step-by-step tutorial so anyone can follow the full workflow.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>Project lead on a team of four. I developed the ML model and led the statistical analysis.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Findings</dt>
-                                                    <dd><span class="todo">The one result worth remembering</span></dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd><span class="todo">pandas, scikit-learn, …</span></dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>Summer 2025</dd>
-                                                </div>
-                                            </dl>
-                                            <ul class="project__links">
-                                                <li><a href="https://zoyanashita.github.io/analysisOfStudentSuccess/" target="_blank" rel="noopener">Tutorial site</a></li>
-                                                <li><a href="#"><span class="todo">GitHub</span></a></li>
-                                            </ul>
-                                        </div>
-                                    </article>
-                                </li> -->
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ---------- DESIGN & IMMERSIVE ---------- -->
-                <div class="tab-panel" role="tabpanel" id="panel-design" aria-labelledby="tab-design" hidden>
-                    <p class="tab-panel__intro">Interactive installations, immersive media, and interface design.</p>
-
-                    <div class="splide project-splide" aria-label="Design and immersive media projects">
-                        <div class="splide__track">
-                            <ul class="splide__list">
-
-                                <!-- Memento of Self -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img class="is-figure" src="assets/images/memento.jpeg"
-                                                alt="Reconstructed portrait of me and my collaborator Abdul Rahem, from the Memento of Self photobooth"
-                                                loading="lazy">
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__lens">Creative direction</p>
-                                            <p class="project__context">Project lead, with collaborator Abdul Rahem</p>
-                                            <h3 class="project__title">Memento of Self</h3>
-                                            <p class="project__summary">An interactive installation about the gap
-                                                between a fluid, ever-changing self and its fixed digital capture. A
-                                                multi-camera booth photographs each visitor, custom software
-                                                reconstructs them as a painterly, dissolving 3D portrait, and they leave
-                                                with a printed copy.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>The creative decision</dt>
-                                                    <dd>Early tests with four cameras failed both visually and
-                                                        geometrically. At seven, appearance held up near the input views
-                                                        while the underlying geometry dissolved and deformed. I chose to
-                                                        keep the seven-camera array and let that dissolve become the
-                                                        portrait itself, since it expressed the piece's idea of a self
-                                                        that can't be fixed in a single capture.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Research question</dt>
-                                                    <dd>Does appearance-based (photometric) reconstruction degrade more
-                                                        gracefully than geometric accuracy when only a few camera views
-                                                        are available?</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>I built the sparse-view Gaussian Splatting reconstruction
-                                                        pipeline, designed and fabricated the booth (housing, camera
-                                                        mounts, lighting, and trigger systems) with woodworking and
-                                                        physical computing, and integrated live rendering in Unreal
-                                                        Engine for exhibition.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Finding</dt>
-                                                    <dd>Visitors responded positively to the portraits despite their
-                                                        poor geometry, and some older visitors said they reminded them
-                                                        of photos from the early 2000s. That gap between geometric
-                                                        accuracy and what people notice now drives my research on
-                                                        human-aligned reconstruction.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Exhibitions</dt>
-                                                    <dd>New Works Incubator Showcase and Henson Mania: A Night of Art,
-                                                        Innovation &amp; Imagination, University of Maryland</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Gaussian Splatting, Physical computing</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>Summer 2026</dd>
-                                                </div>
-                                            </dl>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Into the Veins -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <video autoplay muted loop playsinline preload="metadata"
-                                                aria-label="Particle cells with trails following a viewer's hands in Into the Veins"
-                                                class="project__video">
-                                                <source src="assets/touchdesigner/blood.mp4" type="video/mp4">
-                                                <source src="assets/touchdesigner/blood.mov" type="video/quicktime">
-                                            </video>
-                                            <p class="project__credit">Music: “SKINS” (instrumental) by DPR IAN.</p>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">Independent final project, ARTT 370</p>
-                                            <h3 class="project__title">Into the Veins</h3>
-                                            <p class="project__summary">An interactive installation: stand in front of
-                                                the screen, wave your hands, and two streams of glowing cells follow
-                                                them through a pulsing, vein-like space.</p>
-                                            <div class="project__pipeline" role="group"
-                                                aria-label="How Into the Veins works">
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Hands</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Camera</li>
-                                                        <li>MediaPipe hand tracking</li>
-                                                        <li>Particle trails per hand</li>
-                                                    </ol>
-                                                </div>
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Sound</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Score</li>
-                                                        <li>Audio amplitude</li>
-                                                        <li>Background motion</li>
-                                                    </ol>
-                                                </div>
-                                            </div>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>Concept</dt>
-                                                    <dd>The piece imagines being inside a blood vessel. White cells with
-                                                        trailing tails drift through a red, vein-like space, and the
-                                                        viewer's hands become the current that steers them.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>The experience</dt>
-                                                    <dd>Each hand spawns its own stream of cells that follows it, so two
-                                                        hands create two separate trails. The background pulses with the
-                                                        amplitude of the instrumental of DPR IAN’s “SKINS.”</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>What I built</dt>
-                                                    <dd>MediaPipe hand tracking driving an independent particle-trail
-                                                        system for each hand, plus an audio-reactive background driven
-                                                        by the score's amplitude.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Exhibition</dt>
-                                                    <dd>On continuous display in the Immersive Media Design Department
-                                                        since July 2026.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>TouchDesigner, MediaPipe hand tracking</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>Spring 2026</dd>
-                                                </div>
-                                            </dl>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Telekinesis -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <a class="video-thumb" href="https://www.youtube.com/watch?v=TxKyq2n_x-o"
-                                                target="_blank" rel="noopener">
-                                                <img src="https://img.youtube.com/vi/TxKyq2n_x-o/hqdefault.jpg"
-                                                    alt="Telekinesis VR obstacle course, video thumbnail"
-                                                    loading="lazy">
-                                                <span class="video-thumb__play">Play video</span>
-                                            </a>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__lens">Teamwork</p>
-                                            <p class="project__context">Project lead and gesture-tracking developer,
-                                                IMDM 290</p>
-                                            <h3 class="project__title">Telekinesis: Give Me a Hand</h3>
-                                            <p class="project__summary">A controller-free virtual reality obstacle
-                                                course driven entirely by hand tracking: players grab, move, and
-                                                manipulate objects with their hands alone.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>Teamwork</dt>
-                                                    <dd>I led a five-person team as project lead and gesture-tracking
-                                                        developer, and also contributed to design.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>What I built</dt>
-                                                    <dd>I reduced gesture-recognition latency for real-time interaction
-                                                        and ran user testing to refine the gesture controls for
-                                                        accessibility.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Exhibition</dt>
-                                                    <dd>Immersive Media Design Showcase, University of Maryland</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Unity, C#, Meta Quest 2, hand tracking</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>Spring 2025</dd>
-                                                </div>
-                                            </dl>
-                                            <ul class="project__links">
-                                                <li><a href="https://www.youtube.com/watch?v=TxKyq2n_x-o"
-                                                        target="_blank" rel="noopener">Watch on YouTube</a></li>
-                                            </ul>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- AWC UI/UX
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <div class="media-ph" role="img" aria-label="Placeholder for AWC interface designs">
-                                                Before / after screens or Figma frames
-                                            </div>
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">Association for Women in Computing at UMD</p>
-                                            <h3 class="project__title"><span class="todo">AWC website redesign</span></h3>
-                                            <p class="project__summary"><span class="todo">The problem members had, and what you changed.</span></p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>Director (now Co-Director) of Design. I handle UI/UX design and front-end development for the AWC website and our yearly Casino Night site.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Process</dt>
-                                                    <dd><span class="todo">Research → wireframes → prototype → build. One line each is enough.</span></dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Figma, <span class="todo">front-end stack</span></dd>
-                                                </div>
-                                            </dl>
-                                            <ul class="project__links">
-                                                <li><a href="#"><span class="todo">Case study</span></a></li>
-                                                <li><a href="#"><span class="todo">Live site</span></a></li>
-                                            </ul>
-                                        </div>
-                                    </article>
-                                </li> -->
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ PAPERS (general descriptions only while under review) ============ -->
-        <!-- Hidden for now: papers are listed in "Papers, exhibitions, and honors" below.
-        <section id="publications" class="section publications">
-            <div class="wrap">
-                <h2 class="section-title">Papers</h2>
-                <ol class="pub-list">
-                    <li class="pub">
-                        <h3 class="pub__title">Deep learning for satellite-based plankton estimation</h3>
-                        <p class="pub__authors"><strong>Z. Rahman</strong> (first author) et al.</p>
-                        <p class="pub__venue">Under review, 2026</p>
-                    </li>
-                    <li class="pub">
-                        <h3 class="pub__title">Representation learning for protein structure</h3>
-                        <p class="pub__authors"><strong>Z. Rahman*</strong> et al.</p>
-                        <p class="pub__venue">Under review, 2026</p>
-                    </li>
-                    <li class="pub">
-                        <h3 class="pub__title">Probabilistic representation learning for protein structure</h3>
-                        <p class="pub__authors"><strong>Z. Rahman*</strong> et al.</p>
-                        <p class="pub__venue">Under review, 2026</p>
-                    </li>
-                </ol>
-                <p class="pub-note">* Co-first author. Titles generalized and co-authors omitted for confidentiality during review.</p>
-            </div>
-        </section>
-        -->
-
-        <!-- ============ TEACHING & INITIATIVES ============ -->
-        <section id="initiatives" class="section initiatives">
-            <div class="wrap">
-                <h2 class="section-title">Leadership &amp; initiatives</h2>
-                <p class="section-intro">Organizations and roles I've taken on, supporting accessibility and entry for
-                    students in creative-technical fields.</p>
-
-                <div class="splide" id="initiativeSplide" aria-label="Leadership and initiatives">
-                    <div class="splide__track">
-                        <ul class="splide__list">
-                            <li class="splide__slide">
-                                <article class="initiative">
-                                    <p class="initiative__role">Co-president, April 2026 to present</p>
-                                    <h3 class="initiative__title">IMMERSE</h3>
-                                    <p class="initiative__sub">Immersive Media Makers Exploring Reality, Simulation, and
-                                        Experience</p>
-                                    <p class="initiative__summary">I turned a departmental advisory board into an
-                                        independent student organization for art and technology, building it from the
-                                        ground up.</p>
-                                    <ul class="initiative__points">
-                                        <li>Wrote its constitution and leadership structure</li>
-                                        <li>Secured <strong>$1,000</strong> to launch flagship events</li>
-                                        <li>Built a <strong>100+</strong> member community, averaging
-                                            <strong>40+</strong> per event
-                                        </li>
-                                    </ul>
-                                </article>
-                            </li>
-                            <li class="splide__slide">
-                                <article class="initiative">
-                                    <p class="initiative__role">Peer advisor, July 2026 to present</p>
-                                    <h3 class="initiative__title">IMD Advising</h3>
-                                    <p class="initiative__sub">Immersive Media Design Undergraduate Administrative
-                                        Services</p>
-                                    <p class="initiative__summary">As the department's only peer advisor, I'm often the
-                                        first person students turn to, especially during staffing transitions.</p>
-                                    <ul class="initiative__points">
-                                        <li>Advised <strong>~30</strong> students in my first three months</li>
-                                        <li>Helped interview candidates for new administrative staff</li>
-                                        <li>Represent the major at open houses and outreach</li>
-                                    </ul>
-                                </article>
-                            </li>
-                            <li class="splide__slide">
-                                <article class="initiative">
-                                    <p class="initiative__role">Co-Director of Design, June 2025 to present</p>
-                                    <h3 class="initiative__title">AWC</h3>
-                                    <p class="initiative__sub">Association for Women in Computing at UMD</p>
-                                    <p class="initiative__summary">I set the direction for AWC's visual identity and
-                                        lead the design team that carries it out.</p>
-                                    <ul class="initiative__points">
-                                        <li>Mentor designers and delegate the team's work</li>
-                                        <li>Represent design in <strong>weekly</strong> executive board meetings</li>
-                                        <li>Own the brand across web, social media, and merchandise</li>
-                                    </ul>
-                                </article>
-                            </li>
-                            <li class="splide__slide">
-                                <article class="initiative">
-                                    <p class="initiative__role">Teaching assistant, Spring 2026</p>
-                                    <h3 class="initiative__title">IMDM 290</h3>
-                                    <p class="initiative__sub">Collaborative Studio I: Image + Time</p>
-                                    <p class="initiative__summary">I helped guide student teams through a capstone
-                                        studio built on Unity and collaborative GitHub workflows.</p>
-                                    <ul class="initiative__points">
-                                        <li>Mentored <strong>6</strong> project groups, meeting twice weekly</li>
-                                        <li>Supported a <strong>28</strong>-student section with office hours four days
-                                            a week</li>
-                                        <li>Led lecture when the professor was away</li>
-                                    </ul>
-                                </article>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ PAPERS, EXHIBITIONS & HONORS ============ -->
-        <section id="honors" class="section recognition">
-            <div class="wrap">
-                <h2 class="section-title">Papers, exhibitions, and honors</h2>
-                <div class="recognition__grid">
-                    <div class="recognition__col">
-                        <h3 class="recognition__head">Papers <span class="recognition__count">3</span></h3>
-                        <ul class="recognition__list">
-                            <li class="rec">
-                                <h4 class="rec__title">CoVaFold: Towards Transferable Protein Representations through
-                                    Contractive Variational Learning</h4>
-                                <p class="rec__meta">P. Vallabhaneni*, A. Tare*, <b>Z. Rahman*</b>, E. Muragaki, F. F.
-                                    Alam</p><span class="rec__status">CSBW 2026, co-located with IEEE BIBM 2026 · Best Paper Award</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Estimating IFCB-Derived Aggregate Biovolume Density from PACE
-                                    Hyperspectral Reflectance with Limited Matchups</h4>
-                                <p class="rec__meta"><b>Z. Rahman</b>, A. R. Ariff, M. Lee</p><span
-                                    class="rec__status">IEEE BigData 2026 Undergraduate and REU Consortium · Best Paper
-                                    Honorable Mention</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Structural Representation Learning for Remote Homology Detection
-                                    of Unseen Protein Families</h4>
-                                <p class="rec__meta"><b>Z. Rahman*</b>, P. Vallabhaneni*, A. Tare*, E. Muragaki, F. F.
-                                    Alam</p><span class="rec__status">CSBW 2026, co-located with IEEE BIBM 2026</span>
-                            </li>
-                        </ul>
-                        <p class="recognition__fine">* Co-first author.</p>
-                    </div>
-                    <div class="recognition__col">
-                        <h3 class="recognition__head">Exhibitions <span class="recognition__count">4</span></h3>
-                        <ul class="recognition__list">
-                            <li class="rec">
-                                <h4 class="rec__title">Into the Veins</h4>
-                                <p class="rec__meta">Ongoing display, Immersive Media Design Department</p><span
-                                    class="rec__date">July 2026 to present</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Memento of Self</h4>
-                                <p class="rec__meta">New Works Incubator Showcase</p><span class="rec__date">Summer
-                                    2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Memento of Self</h4>
-                                <p class="rec__meta">Henson Mania: A Night of Art, Innovation &amp; Imagination</p><span
-                                    class="rec__date">Summer 2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Telekinesis: Give Me a Hand</h4>
-                                <p class="rec__meta">Immersive Media Design Showcase</p><span class="rec__date">Spring
-                                    2025</span>
-                            </li>
-                        </ul>
-                        <h3 class="recognition__head recognition__head--spaced">Presentations</h3>
-                        <ul class="recognition__list">
-                            <li class="rec">
-                                <h4 class="rec__title">Poster presentation</h4>
-                                <p class="rec__meta">Satellite-based plankton research, Student Undergraduate Research
-                                    Conference (SURC)</p><span class="rec__date">July 2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Oral presentation</h4>
-                                <p class="rec__meta">Remote homology detection research, CSBW 2026 (IEEE BIBM 2026), Dallas, TX</p><span class="rec__date">December 2026</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="recognition__col">
-                        <h3 class="recognition__head">Honors <span class="recognition__count">4</span></h3>
-                        <ul class="recognition__list">
-                            <li class="rec">
-                                <h4 class="rec__title">Best Paper Award</h4>
-                                <p class="rec__meta">CSBW 2026, co-located with IEEE BIBM 2026, for CoVaFold</p><span
-                                    class="rec__date">December 2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Best Paper Honorable Mention</h4>
-                                <p class="rec__meta">IEEE BigData 2026 Undergraduate and REU Consortium</p><span
-                                    class="rec__date">December 2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Best Use of Tiger Data (MLH)</h4>
-                                <p class="rec__meta">Technica 2026, for Zephora, a real-time air quality tracker</p>
-                                <span class="rec__date">October 2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Selected Student Speaker</h4>
-                                <p class="rec__meta">Immersive Media Design Senior Capstone Exhibition. Chosen from the
-                                    junior class for demonstrated departmental leadership.</p><span
-                                    class="rec__date">Spring 2026</span>
-                            </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Dean's List</h4>
-                                <p class="rec__meta">College of Computer, Mathematical, and Natural Sciences and College
-                                    of Arts and Humanities</p><span class="rec__date">Spring 2025, Fall 2025, Spring
-                                    2026</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <p class="recognition__note">Exhibitions and the SURC Poster are at the University of Maryland.</p>
-            </div>
-        </section>
-
-        <!-- ============ ART ============ -->
-        <section id="art" class="section art">
-            <div class="wrap">
-                <div class="art__head">
-                    <div>
-                        <h2 class="section-title">Art archive</h2>
-                        <p class="section-intro" id="artCaption">Fun pieces across drawing, motion, and graphic
-                            design.</p>
-                    </div>
-
-                    <div class="filters" role="group" aria-label="Filter artwork">
-                        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
-                        <button class="filter" type="button" data-filter="misc" aria-pressed="false">Coursework</button>
-                        <button class="filter" type="button" data-filter="touchdesigner"
-                            aria-pressed="false">TouchDesigner</button>
-                        <button class="filter" type="button" data-filter="graphics"
-                            aria-pressed="false">Graphics</button>
-                    </div>
-                </div>
-
-                <!-- Each slide is a button so it works with keyboard. data-* fills the lightbox. -->
-                <div class="splide" id="artSplide" aria-label="Art archive">
-                    <div class="splide__track">
-                        <ul class="splide__list">
-                            <li class="splide__slide" data-category="misc">
-                                <button class="art-tile" type="button" data-type="video"
-                                    data-src="assets/images/old-portfolio/ARTT 110 Final copy.mp4"
-                                    data-title="Hand-drawn headphones animation (pencil)">
-                                    <video muted loop playsinline autoplay preload="metadata"
-                                        src="assets/images/old-portfolio/ARTT 110 Final copy.mp4"></video>
-                                    <span class="art-tile__label">Hand-drawn headphones animation (pencil)</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="touchdesigner">
-                                <button class="art-tile" type="button" data-type="video"
-                                    data-src="assets/touchdesigner/pulse.mp4"
-                                    data-title="Pulse-sensor activated animation">
-                                    <video muted loop playsinline autoplay preload="metadata"
-                                        src="assets/touchdesigner/pulse.mp4"></video>
-                                    <span class="art-tile__label">Pulse-sensor activated animation</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="touchdesigner">
-                                <button class="art-tile" type="button" data-type="video"
-                                    data-src="assets/touchdesigner/blood.mp4" data-title="Into the Veins">
-                                    <video muted loop playsinline autoplay preload="metadata"
-                                        src="assets/touchdesigner/blood.mp4"></video>
-                                    <span class="art-tile__label">Into the Veins</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="misc">
-                                <button class="art-tile" type="button" data-type="youtube" data-youtube-id="TxKyq2n_x-o"
-                                    data-title="Telekinesis: Give Me a Hand">
-                                    <img src="https://img.youtube.com/vi/TxKyq2n_x-o/hqdefault.jpg"
-                                        alt="Telekinesis VR project" loading="lazy">
-                                    <span class="art-tile__label">Telekinesis: Give Me a Hand</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="misc">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/old-portfolio/Self Portrait.jpeg"
-                                    data-title="Self-portrait drawing (pencil)">
-                                    <img src="assets/images/old-portfolio/Self Portrait.jpeg"
-                                        alt="Self-portrait drawing" loading="lazy">
-                                    <span class="art-tile__label">Self-portrait drawing (pencil)</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="all">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/old-portfolio/Quick Animation.gif"
-                                    data-title="Pig animation">
-                                    <img src="assets/images/old-portfolio/Quick Animation.gif" alt="Pig animation"
-                                        loading="lazy">
-                                    <span class="art-tile__label">Pig animation</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="misc">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/old-portfolio/Surrealist.jpeg"
-                                    data-title="Surrealist drawing (photoshop)">
-                                    <img src="assets/images/old-portfolio/Surrealist.jpeg" alt="Surrealist drawing"
-                                        loading="lazy">
-                                    <span class="art-tile__label">Surrealist (photoshop)</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="all">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/old-portfolio/pig.JPEG" data-title="Pig drawing">
-                                    <img src="assets/images/old-portfolio/pig.JPEG" alt="Pig drawing" loading="lazy">
-                                    <span class="art-tile__label">Pig drawing</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="touchdesigner">
-                                <button class="art-tile" type="button" data-type="video"
-                                    data-src="assets/touchdesigner/ninjago.mp4" data-title="3D tech fantasy animation">
-                                    <video muted loop playsinline autoplay preload="metadata"
-                                        src="assets/touchdesigner/ninjago.mp4"></video>
-                                    <span class="art-tile__label">3D tech fantasy animation</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="misc">
-                                <!-- Check this filename's case: GitHub Pages treats .JPG and .jpg as different files -->
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/old-portfolio/ARTT110 Reduction.jpg"
-                                    data-title="Reduction drawing (charcoal)">
-                                    <img src="assets/images/old-portfolio/ARTT110 Reduction.jpg" alt="Reduction drawing"
-                                        loading="lazy">
-                                    <span class="art-tile__label">Reduction drawing (charcoal)</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="touchdesigner">
-                                <button class="art-tile" type="button" data-type="video"
-                                    data-src="assets/touchdesigner/dancing.mp4" data-title="Cube animation">
-                                    <video muted loop playsinline autoplay preload="metadata"
-                                        src="assets/touchdesigner/dancing.mp4"></video>
-                                    <span class="art-tile__label">Cube animation</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="misc">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/old-portfolio/Fruits.JPG"
-                                    data-title="Fruit still life (oil pastel)">
-                                    <img src="assets/images/old-portfolio/Fruits.JPG"
-                                        alt="Fruit still life (oil pastel)" loading="lazy">
-                                    <span class="art-tile__label">Fruit still life (oil pastel)</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="graphics">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/graphic1.png" data-title="AWC Grind Night">
-                                    <img src="assets/images/graphic1.png" alt="AWC Grind Night" loading="lazy">
-                                    <span class="art-tile__label">AWC Grind Night</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="graphics">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/graphic2.png" data-title="AWC Merch Design">
-                                    <img src="assets/images/graphic2.png" alt="AWC Merch Design" loading="lazy">
-                                    <span class="art-tile__label">AWC Merch Design</span>
-                                </button>
-                            </li>
-                            <li class="splide__slide" data-category="graphics">
-                                <button class="art-tile" type="button" data-type="image"
-                                    data-src="assets/images/graphic3.png" data-title="Join AWC Flyer">
-                                    <img src="assets/images/graphic3.png" alt="Join AWC Flyer" loading="lazy">
-                                    <span class="art-tile__label">Join AWC Flyer</span>
-                                </button>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ CONTACT ============ -->
-        <section id="contact" class="section contact">
-            <div class="wrap contact__grid">
-                <h2 class="contact__title">Get in Touch</h2>
-
-                <ul class="contact__list">
-                    <li>
-                        <span class="contact__label">Email</span>
-                        <a href="mailto:rahmanzn2016@gmail.com">rahmanzn2016@gmail.com</a>
-                    </li>
-                    <li>
-                        <span class="contact__label">LinkedIn</span>
-                        <a href="https://www.linkedin.com/in/zoya-rahman-dmv" target="_blank"
-                            rel="noopener">zoya-rahman-dmv</a>
-                    </li>
-                    <li>
-                        <span class="contact__label">GitHub</span>
-                        <a href="https://github.com/zoyanashita" target="_blank" rel="noopener">zoyanashita</a>
-                    </li>
-                    <li>
-                        <span class="contact__label">CV</span>
-                        <a href="assets/Zoya_Rahman_CV.pdf" target="_blank" rel="noopener">Download PDF</a>
-                    </li>
                 </ul>
             </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="wrap footer__inner">
-            <p>© 2026 Zoya Rahman</p>
-            <a href="#top">Back to top</a>
         </div>
-    </footer>
+    </header>
 
-    <!-- Art lightbox (native dialog, no Bootstrap needed) -->
-    <dialog class="lightbox" id="artDialog" aria-labelledby="artDialogTitle">
+    <div class="container page">
+
+        <!-- ============ MAIN CONTENT ============ -->
+        <main id="main" class="content">
+
+            <!-- ---------- ABOUT ---------- -->
+            <section id="about" class="section">
+                <h2 class="visually-hidden">About</h2>
+                <p class="lede">
+                    I am an undergraduate researcher at the University of Maryland, completing a B.S. in Computer
+                    Science (Data Science concentration) and a B.A. in Immersive Media Design (May 2027).
+                </p>
+                <p>
+                    Today's sensing and reconstruction systems optimize for pixel-level accuracy, but embodied
+                    interaction depends on what people actually notice. I want to build 3D capture and rendering
+                    systems for XR and telepresence that adapt to the people using them, spending fidelity only
+                    where it matters. That question came from <a href="#memento">Memento of Self</a>, a
+                    reconstruction photobooth that showed me where human and machine perception diverge.
+                </p>
+                <p>
+                    I currently work with <a href="https://emd.cs.umd.edu/" target="_blank" rel="noopener">Dr. Jun
+                        Nishida</a> in the Embodied Dynamics Laboratory and with Prof. Cy Keener. Previously, I
+                    worked with Dr. Fardina F. Alam in the FAIR Lab and led a project with Dr. Myungin Lee.
+                </p>
+                <p class="callout"><strong>I am applying to PhD programs for Fall 2027,</strong> in HCI and computer
+                    vision. I am interested in discussing with faculty working on perception-aware capture, rendering, or XR.</p>
+                <ul class="tags" aria-label="Research interests">
+                    <li>Human–computer interaction</li>
+                    <li>Human perception</li>
+                    <li>Computer vision</li>
+                    <li>3D reconstruction</li>
+                    <li>Representation learning</li>
+                </ul>
+            </section>
+
+            <!-- ---------- NEWS (newest first; keep ~7 visible, move older ones into the <details>) ---------- -->
+            <section id="news" class="section">
+                <h2 class="section-title">News</h2>
+                <ul class="news">
+                    <li><span class="news__date">Dec 2026</span><span>My <a href="#proj-vggt">VGGT Photobooth</a>
+                            is now on display in the University of Maryland's Immersive Media Design Department.</span></li>
+                    <li><span class="news__date">Dec 2026</span><span>Our paper <a href="#pub-covafold">CoVaFold</a>
+                            won the <strong class="hl">Best Paper Award</strong> at the 19th International Workshop on Computational Structural
+                                Bioinformatics (CSBW), IEEE BIBM 2026.</span></li>
+                    <li><span class="news__date">Dec 2026</span><span>Gave an oral presentation on <a
+                                href="#pub-homology">remote homology detection</a> at the 19th International Workshop on Computational Structural
+                                Bioinformatics (CSBW), IEEE BIBM 2026, presented
+                            with Erica Muragaki.</span></li>
+                    <li><span class="news__date">Dec 2026</span><span>My first-author paper received a <strong
+                                class="hl">Best Paper Honorable Mention</strong> at the IEEE BigData 2026
+                            Undergraduate and REU Consortium.</span></li>
+                    <li><span class="news__date">Oct 2026</span><span>Two co-first-author papers accepted to the 19th International Workshop on Computational Structural
+                                Bioinformatics (CSBW), IEEE BIBM 2026.</span></li>
+                    <li><span class="news__date">Oct 2026</span><span>Our team won Best Use of Tiger Data (MLH) at
+                            Technica 2026 with <a href="#proj-zephora">Zephora</a>.</span></li>
+                    <li><span class="news__date">Sep 2026</span><span>Started independent research on <a
+                                href="#iceberg">iceberg 3D reconstruction</a> with Prof. Cy Keener.</span></li>
+                </ul>
+                <details class="news__more">
+                    <summary>Older news</summary>
+                    <ul class="news">
+                        <li><span class="news__date">Aug 2026</span><span>Joined the Embodied Dynamics Laboratory at the University of Maryland, College Park, under
+                                Dr. Jun Nishida.</span></li>
+                        <li><span class="news__date">Jul 2026</span><span><a href="#proj-veins">Into the Veins</a>
+                                went on continuous display in UMD's Immersive Media Design Department.</span></li>
+                        <li><span class="news__date">Jul 2026</span><span>Presented a poster on satellite-based
+                                plankton estimation at UMD's Student Undergraduate Research Conference.</span></li>
+                        <li><span class="news__date">Summer 2026</span><span><a href="#memento">Memento of Self</a>
+                                exhibited at the New Works Incubator Showcase and Henson Mania.</span></li>
+                        <li><span class="news__date">Spring 2026</span><span>Selected as student speaker for the
+                                Immersive Media Design Senior Capstone Exhibition.</span></li>
+                    </ul>
+                </details>
+            </section>
+
+            <!-- ---------- PUBLICATIONS ----------
+                 To add links when you have them, put these inside <ul class="pub__links">:
+                 <li><a href="assets/papers/your-paper.pdf">PDF</a></li>
+                 <li><a href="https://github.com/...">Code</a></li>
+                 <li><a href="assets/slides/your-talk.pdf">Slides</a></li>
+                 To use a paper figure as the thumbnail, replace the <div class="pub__venue-tile"> with
+                 <button class="thumb-btn" type="button" data-lightbox data-type="image" data-src="assets/images/fig.png" data-title="Figure caption">
+                     <img src="assets/images/fig.png" alt="Describe the figure">
+                 </button>
+            -->
+            <section id="publications" class="section">
+                <h2 class="section-title">Publications</h2>
+                <ol class="pubs">
+                    <li class="pub" id="pub-covafold">
+                        <div class="pub__thumb">
+                            <div class="pub__venue-tile" aria-hidden="true"><span>CSBW</span><span>2026</span></div>
+                        </div>
+                        <div class="pub__body">
+                            <p class="pub__badges"><span class="badge badge--award">Best Paper Award</span></p>
+                            <h3 class="pub__title">CoVaFold: Towards Transferable Protein Representations through
+                                Contractive Variational Learning</h3>
+                            <p class="pub__authors">P. Vallabhaneni*, A. Tare*, <span class="me">Z. Rahman*</span>, E.
+                                Muragaki, F. F. Alam</p>
+                            <p class="pub__venue">19th International Workshop on Computational Structural
+                                Bioinformatics (CSBW), IEEE BIBM 2026</p>
+                            <p class="pub__tldr">A contractive variational autoencoder for learning protein structure
+                                representations that transfer to unseen folds.</p>
+                            <ul class="pub__links"></ul>
+                        </div>
+                    </li>
+
+                    <li class="pub" id="pub-homology">
+                        <div class="pub__thumb">
+                            <div class="pub__venue-tile" aria-hidden="true"><span>CSBW</span><span>2026</span></div>
+                        </div>
+                        <div class="pub__body">
+                            <p class="pub__badges"><span class="badge">Oral presentation</span></p>
+                            <h3 class="pub__title">Structural Representation Learning for Remote Homology Detection of
+                                Unseen Protein Families</h3>
+                            <p class="pub__authors"><span class="me">Z. Rahman*</span>, P. Vallabhaneni*, A. Tare*, E.
+                                Muragaki, F. F. Alam</p>
+                            <p class="pub__venue">19th International Workshop on Computational Structural
+                                Bioinformatics (CSBW), IEEE BIBM 2026</p>
+                            <p class="pub__tldr">Tests whether representations learned for fold classification can
+                                find evolutionary relatives from protein families never seen in training. I developed
+                                this project from scratch.</p>
+                            <ul class="pub__links"></ul>
+                        </div>
+                    </li>
+
+                    <li class="pub" id="pub-pace">
+                        <div class="pub__thumb">
+                            <button class="thumb-btn" type="button" data-lightbox data-type="image"
+                                data-src="assets/images/SURC Poster Presentation.png"
+                                data-title="Pipeline of PACE OCI data input for plankton estimation (made by me in Illustrator)">
+                                <img src="assets/images/SURC Poster Presentation.png"
+                                    alt="Pipeline diagram of NASA PACE hyperspectral data input for plankton estimation"
+                                    loading="lazy">
+                            </button>
+                        </div>
+                        <div class="pub__body">
+                            <p class="pub__badges"><span class="badge badge--award">Best Paper Honorable Mention</span>
+                            </p>
+                            <h3 class="pub__title">Estimating IFCB-Derived Aggregate Biovolume Density from PACE
+                                Hyperspectral Reflectance with Limited Matchups</h3>
+                            <p class="pub__authors"><span class="me">Z. Rahman</span>, A. R. Ariff, M. Lee</p>
+                            <p class="pub__venue">IEEE BigData 2026 Undergraduate and REU Consortium</p>
+                            <p class="pub__tldr">Compact CNNs that estimate plankton biovolume from NASA PACE satellite
+                                imagery when only a few hundred satellite–ship matchups exist. I proposed and led this
+                                project, growing it from an independent study into a team effort.</p>
+                            <ul class="pub__links"></ul>
+                        </div>
+                    </li>
+                </ol>
+                <p class="footnote">* Equal contribution</p>
+            </section>
+
+            <!-- ---------- RESEARCH (ongoing and unpublished work) ---------- -->
+            <section id="research" class="section">
+                <h2 class="section-title">Research</h2>
+                <ul class="entries">
+                    <li class="entry" id="emd">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn" type="button" data-lightbox data-type="image"
+                                data-src="assets/images/EMD.jpeg" data-title="Embodied Dynamics Laboratory">
+                                <img src="assets/images/EMD.jpeg" alt="Embodied Dynamics Laboratory" loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Embodied Dynamics Laboratory</h3>
+                            <p class="entry__meta">Undergraduate Research Assistant, with Dr. Jun Nishida · Aug 2026 – present</p>
+                            <p>Human-subjects studies on wearable interfaces that change how people perceive and learn physical skills. <strong>Wearable perception study:</strong> I redesigned the baseline condition's view-blocking effect, replacing full occlusion with a blur grounded in visual-attention research (Unity, C#, Meta Quest 3), and ran participant sessions. <strong>Embodied skill study:</strong> with the study team, I set up and piloted an eye-tracking study and coded and annotated data. <strong>Gaze interface study:</strong> I segmented models for device fabrication in Autodesk Fusion.</p>
+                            <ul class="entry__links">
+                                <li><a href="https://emd.cs.umd.edu/" target="_blank" rel="noopener">Lab website</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="entry" id="iceberg">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn" type="button" data-lightbox data-type="image"
+                                data-src="assets/images/iceberg.jpeg" data-title="Floating iceberg (illustrative image)">
+                                <img src="assets/images/iceberg.jpeg" alt="Floating iceberg (illustrative image)" loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Iceberg 3D Reconstruction</h3>
+                            <p class="entry__meta">Independent Undergraduate Research, with Prof. Cy Keener · Sep 2026 – present</p>
+                            <p>A feasibility study testing whether camera imagery and sonar data that vessels already collect can support 3D reconstruction of floating icebergs. I'm preprocessing and aligning the image and sonar data, reproducing a vessel-based underwater photogrammetry approach, and extending prior neural radiance field (NeRF) work on Arctic ice.</p>
+                        </div>
+                    </li>
+                    <li class="entry" id="pace">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn" type="button" data-lightbox data-type="image"
+                                data-src="assets/images/SURC Poster Presentation.png" data-title="Pipeline of PACE OCI data input for plankton estimation (made by me in Illustrator)">
+                                <img src="assets/images/SURC Poster Presentation.png" alt="Pipeline diagram of NASA PACE hyperspectral data input for plankton estimation" loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Hyperspectral Deep Learning for Plankton Estimation</h3>
+                            <p class="entry__meta">Undergraduate Research Project Leader, with Dr. Myungin Lee · Jan – Oct 2026</p>
+                            <p>I proposed and led an independent project estimating plankton bloom biomass and community composition from NASA PACE hyperspectral satellite imagery and in-situ oceanographic data. I designed compact spatiotemporal CNNs for settings where paired training examples are scarce, built a grouped evaluation protocol that keeps near-duplicate observations out of both training and test sets, and grew the work from an independent study into a team project.</p>
+                            <p class="entry__note">First-author paper at IEEE BigData 2026 REU Consortium, Best Paper Honorable Mention. Poster at UMD SURC 2026.</p>
+                            <ul class="entry__links">
+                                <li><a href="#pub-pace">Paper</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="entry" id="protein">
+                        <div class="entry__thumb">
+                            <div class="pub__venue-tile" aria-hidden="true"><span>FAIR</span><span>Lab</span></div>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Protein Structure Representation Learning</h3>
+                            <p class="entry__meta">Undergraduate Research Assistant, FAIR Lab, with Dr. Fardina F. Alam · Sep 2025 – Oct 2026</p>
+                            <p>I developed hybrid autoencoder-CNN architectures in PyTorch for protein structure representation and classification on UMD's HPC clusters, and evaluated whether learned representations generalize to protein families held out from training using statistical testing. I also developed the remote homology detection project from scratch as an application of the team's methods, and reviewed and presented literature to guide model design.</p>
+                            <p class="entry__note">Co-first author on two CSBW 2026 papers (IEEE BIBM), including the Best Paper Award.</p>
+                            <ul class="entry__links">
+                                <li><a href="#pub-homology">Remote homology paper</a></li>
+                                <li><a href="#pub-covafold">CoVaFold paper</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="entry" id="memento">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn thumb-btn--contain" type="button" data-lightbox data-type="image"
+                                data-src="assets/images/memento.jpeg" data-title="Reconstructed portrait of me and my collaborator Abdul Rahem, from Memento of Self">
+                                <img src="assets/images/memento.jpeg" alt="Reconstructed portrait from the Memento of Self photobooth" loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Memento of Self: Sparse-View Photometric Reconstruction</h3>
+                            <p class="entry__meta">Project Lead, with Abdul Rahem · Summer 2026</p>
+                            <p>An installation that qualitatively investigated whether appearance-based (photometric) reconstruction degrades more gracefully than geometric accuracy under sparse camera views. I built a sparse-view Gaussian Splatting pipeline that reconstructs visitors from a multi-camera array as painterly 3D portraits, and designed and fabricated the booth with woodworking and physical computing. A seven-camera array produced visually convincing reconstructions with deformed geometry, which motivates my research on human-aligned reconstruction.</p>
+                            <p class="entry__note">Exhibited at the New Works Incubator Showcase and Henson Mania, University of Maryland.</p>
+                        </div>
+                    </li>
+                    <li class="entry" id="fda">
+                        <div class="entry__thumb">
+                            <div class="pub__venue-tile" aria-hidden="true"><span>FDA</span><span>2024–25</span></div>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Machine Learning Evaluation for Medical Imaging</h3>
+                            <p class="entry__meta">Biomedical Machine Learning Intern, U.S. Food and Drug Administration · Nov 2024 – Jan 2025</p>
+                            <p>Working under PhD researchers, I evaluated the credibility of a machine learning model for medical image analysis: curating and processing imaging datasets, designing and running four experiments with full methodology documentation, and analyzing and presenting results to the research team (Python, Matplotlib).</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- ---------- TEACHING & SERVICE ---------- -->
+            <section id="service" class="section">
+                <h2 class="section-title">Teaching &amp; Service</h2>
+                <ul class="rows">
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Teaching Assistant, IMDM 290: Collaborative Studio I</h3>
+                            <span class="row__date">Spring 2026</span>
+                        </div>
+                        <p>Supported a 28-student section of a Unity (C#) and GitHub capstone studio: met with six project
+                            groups twice weekly, held office hours four days a week, and led lecture in the professor's
+                            absence.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Peer Advisor, Immersive Media Design</h3>
+                            <span class="row__date">Jul 2026 – present</span>
+                        </div>
+                        <p>The department's only peer advisor. Advised about 30 current and prospective students in my first
+                            three months on four-year plans and course selection, served as the student point of contact
+                            during staffing transitions, and helped interview new administrative staff.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Co-President, IMMERSE</h3>
+                            <span class="row__date">Apr 2026 – present</span>
+                        </div>
+                        <p>Led the transition of the IMD student advisory board into an independent organization for art and
+                            technology: wrote its constitution, secured $1,000 in departmental funding, designed its
+                            website and brand, and grew it to 100+ students with 40+ at an average event.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Co-Director of Design, Association for Women in Computing</h3>
+                            <span class="row__date">Jun 2025 – present</span>
+                        </div>
+                        <p>Lead AWC's visual identity, website UI/UX, and front-end development, and manage and mentor the
+                            design team.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- ---------- HONORS, PRESENTATIONS & EXHIBITIONS ---------- -->
+            <section id="honors" class="section">
+                <h2 class="section-title">Honors &amp; Presentations</h2>
+                <h3 class="subsection-title">Honors</h3>
+                <ul class="rows">
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Best Paper Award, CSBW 2026 (IEEE BIBM)</h3>
+                            <span class="row__date">Dec 2026</span>
+                        </div>
+                        <p>For <a href="#pub-covafold">CoVaFold</a>.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Best Paper Honorable Mention, IEEE BigData 2026 REU Consortium</h3>
+                            <span class="row__date">Dec 2026</span>
+                        </div>
+                        <p>For my first-author paper on <a href="#pub-pace">plankton estimation from PACE imagery</a>.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Winner, Best Use of Tiger Data (MLH), Technica 2026</h3>
+                            <span class="row__date">Oct 2026</span>
+                        </div>
+                        <p>For <a href="#proj-zephora">Zephora</a>, a real-time air quality tracker.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Selected Student Speaker, IMD Senior Capstone Exhibition</h3>
+                            <span class="row__date">Spring 2026</span>
+                        </div>
+                        <p>Chosen from the junior class for demonstrated departmental leadership.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Dean's List, University of Maryland</h3>
+                            <span class="row__date">4 semesters</span>
+                        </div>
+                        <p>Spring 2026, Fall 2025, Spring 2025, Fall 2023.</p>
+                    </li>
+                </ul>
+
+                <h3 class="subsection-title">Presentations</h3>
+                <ul class="rows">
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Oral presentation, CSBW 2026 (IEEE BIBM), Dallas, TX</h3>
+                            <span class="row__date">Dec 2026</span>
+                        </div>
+                        <p><a href="#pub-homology">Structural Representation Learning for Remote Homology Detection of Unseen Protein Families</a>. Presented with Erica Muragaki.</p>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title">Poster, UMD Student Undergraduate Research Conference</h3>
+                            <span class="row__date">Jul 2026</span>
+                        </div>
+                        <p>PACE OCI Remote-Sensing Reflectance for Phytoplankton Community Classification and Short-Horizon Bloom-Risk Estimation. Presented with Abdul Rahem Ariff.</p>
+                    </li>
+                </ul>
+
+                <h3 class="subsection-title">Exhibitions</h3>
+                <ul class="rows">
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title"><a href="#proj-vggt">VGGT Photobooth</a>, ongoing display, Immersive Media Design Department</h3>
+                            <span class="row__date">Dec 2026 – present</span>
+                        </div>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title"><a href="#proj-veins">Into the Veins</a>, display, Immersive Media Design Department</h3>
+                            <span class="row__date">Jul – Dec 2026</span>
+                        </div>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title"><a href="#memento">Memento of Self</a>, New Works Incubator Showcase</h3>
+                            <span class="row__date">Summer 2026</span>
+                        </div>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title"><a href="#memento">Memento of Self</a>, Henson Mania: A Night of Art, Innovation &amp; Imagination</h3>
+                            <span class="row__date">Summer 2026</span>
+                        </div>
+                    </li>
+                    <li class="row">
+                        <div class="row__head">
+                            <h3 class="row__title"><a href="#proj-telekinesis">Telekinesis: Give Me a Hand</a>, Immersive Media Design Showcase</h3>
+                            <span class="row__date">Spring 2025</span>
+                        </div>
+                    </li>
+                </ul>
+                <p class="footnote">All at the University of Maryland unless noted.</p>
+            </section>
+
+            <!-- ---------- PROJECTS ---------- -->
+            <section id="projects" class="section">
+                <h2 class="section-title">Projects</h2>
+                <ul class="entries">
+                    <!-- Thumbnail loads from your project page. To host it here instead, save
+                         img/exhibit.jpeg into assets/images/ and change both src paths below. -->
+                    <li class="entry" id="proj-vggt">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn" type="button" data-lightbox data-type="image"
+                                data-src="https://zoyanashita.github.io/vggt_photobooth/img/exhibit.jpeg"
+                                data-title="VGGT Photobooth on display in the Immersive Media Design hallway">
+                                <img src="https://zoyanashita.github.io/vggt_photobooth/img/exhibit.jpeg"
+                                    alt="VGGT Photobooth on a vertical display in the IMD department hallway"
+                                    loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title"><a href="https://zoyanashita.github.io/vggt_photobooth/" target="_blank"
+                                    rel="noopener">VGGT Photobooth: Single-Image 3D Reconstruction</a></h3>
+                            <p class="entry__meta">Interactive installation, ARTT 479A, advised by Prof. Cy Keener · Fall 2026</p>
+                            <p>A photobooth that rebuilds a visitor's webcam photo in 3D with VGGT, a feed-forward
+                                reconstruction model, and shows the photo, predicted depth, and point cloud side by
+                                side. Rotating to the side exposes how flat a single view really is, and that gap
+                                between the front view and the side view is the subject of the piece. I built the pipeline
+                                (per-pixel depth and camera prediction, unprojection, and confidence-based filtering) and a
+                                touch-free interface where MediaPipe hand gestures take the photo, rotate, and zoom.
+                                On display in the IMD Department since December 2026.</p>
+                            <ul class="entry__links">
+                                <li><a href="https://zoyanashita.github.io/vggt_photobooth/" target="_blank"
+                                        rel="noopener">Project page</a></li>
+                                <li><a href="https://drive.google.com/file/d/1GIk_OWrg0tbcPiOrVgbeEiBsMk1IcYGX/view?usp=sharing"
+                                        target="_blank" rel="noopener">Video</a></li>
+                                <li><a href="https://github.com/zoyanashita/vggt_photobooth" target="_blank"
+                                        rel="noopener">Code</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="entry" id="proj-zephora">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn" type="button" data-lightbox data-type="image"
+                                data-src="assets/images/after-tabs-cities-desktop.png"
+                                data-title="Zephora's Your cities view">
+                                <img src="assets/images/after-tabs-cities-desktop.png"
+                                    alt="Zephora's Your cities view with live air quality readings" loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <p class="pub__badges"><span class="badge badge--award">Best Use of Tiger Data, Technica
+                                    2026</span></p>
+                            <h3 class="entry__title">Zephora: Real-Time Air Quality Tracker</h3>
+                            <p class="entry__meta">Team hackathon project · Oct 2026</p>
+                            <p>Turns live community air-sensor readings into city cards, a sensor map, and alerts. I
+                                built the PostgreSQL/TimescaleDB data pipeline and led a UI/UX design grounded in
+                                usability research and WCAG contrast standards.</p>
+                            <ul class="entry__links">
+                                <li><a href="https://github.com/AnnaGustafson2/Zephora" target="_blank"
+                                        rel="noopener">GitHub</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="entry" id="proj-telekinesis">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn thumb-btn--video" type="button" data-lightbox data-type="youtube"
+                                data-youtube-id="TxKyq2n_x-o" data-title="Telekinesis: Give Me a Hand">
+                                <img src="https://img.youtube.com/vi/TxKyq2n_x-o/hqdefault.jpg"
+                                    alt="Telekinesis VR video thumbnail" loading="lazy">
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Telekinesis: Give Me a Hand</h3>
+                            <p class="entry__meta">Project Lead, 5-person team · Spring 2025</p>
+                            <p>A controller-free VR obstacle course driven by hand tracking (Unity, Meta Quest 2). I led
+                                the team, reduced gesture-recognition latency, and ran user testing to make the gestures
+                                more accessible.</p>
+                            <ul class="entry__links">
+                                <li><a href="https://www.youtube.com/watch?v=TxKyq2n_x-o" target="_blank"
+                                        rel="noopener">Video</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="entry" id="proj-veins">
+                        <div class="entry__thumb">
+                            <button class="thumb-btn thumb-btn--video" type="button" data-lightbox data-type="video"
+                                data-src="assets/touchdesigner/blood.mp4" data-title="Into the Veins">
+                                <video muted loop playsinline autoplay preload="metadata"
+                                    src="assets/touchdesigner/blood.mp4"
+                                    aria-label="Particle cells following a viewer's hands"></video>
+                            </button>
+                        </div>
+                        <div class="entry__body">
+                            <h3 class="entry__title">Into the Veins</h3>
+                            <p class="entry__meta">Interactive installation, ARTT 370 · Spring 2026</p>
+                            <p>Wave your hands and two streams of glowing cells follow them through a pulsing,
+                                vein-like space, built with MediaPipe hand tracking and audio-reactive rendering in
+                                TouchDesigner. On display in the IMD Department from July to December 2026.</p>
+                            <p class="entry__note">Music: "SKINS" (instrumental) by DPR IAN.</p>
+                        </div>
+                    </li>
+                </ul>
+                <p class="more-link"><a href="creative.html">See my creative work →</a></p>
+            </section>
+
+            <footer class="footer">
+                <p>© 2026 Zoya Rahman · Last updated December 2026</p>
+            </footer>
+        </main>
+
+        <!-- ============ SECTION NAV (right column; top bar on small screens) ============ -->
+        <nav class="page-nav" aria-label="Sections">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#service">Teaching &amp; Service</a></li>
+                <li><a href="#honors">Honors</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="creative.html">Creative Work</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Lightbox -->
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxTitle">
         <div class="lightbox__bar">
-            <h2 class="lightbox__title" id="artDialogTitle"></h2>
-            <button class="lightbox__close" type="button" aria-label="Close">Close</button>
+            <h2 class="lightbox__title" id="lightboxTitle"></h2>
+            <button class="lightbox__close" type="button">Close</button>
         </div>
-        <div class="lightbox__body" id="artDialogBody"></div>
+        <div class="lightbox__body" id="lightboxBody"></div>
     </dialog>
 
-    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
     <script src="assets/js/script.js"></script>
 </body>
 

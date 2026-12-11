@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Creative Work — Zoya Rahman</title>
+    <meta name="description"
+        content="Drawing, animation, interactive visuals, and graphic design by Zoya Rahman, Immersive Media Design at the University of Maryland.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============ HEADER: photo + name + links ============ -->
+    <header class="masthead">
+        <div class="container masthead__grid">
+            <a class="masthead__photo" href="index.html">
+                <img src="assets/images/headshot-900.jpg" alt="Portrait of Zoya Rahman" width="900" height="600">
+            </a>
+            <div class="masthead__id">
+                <p class="masthead__name"><span>Zoya</span> Rahman</p>
+                <p class="masthead__role">Undergraduate Researcher · Computer Science &amp; Immersive Media Design ·
+                    University of Maryland, College Park</p>
+                <ul class="pills">
+                    <li><a href="mailto:rahmanzn2016@gmail.com">Email</a></li>
+                    <li><a href="assets/Zoya_Rahman_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+                    <li><a href="https://github.com/zoyanashita" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/zoya-rahman-dmv" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <!-- TODO: uncomment once your Google Scholar profile exists
+                    <li><a href="https://scholar.google.com/citations?user=YOUR-ID" target="_blank" rel="noopener">Google Scholar</a></li>
+                    -->
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container page">
+
+        <!-- ============ MAIN CONTENT ============ -->
+        <main id="main" class="content">
+            <section class="section">
+                <h1 class="page-title">Creative Work</h1>
+                <p class="lede">
+                    Outside of my research, I also pursued a B.A. in Immersive Media Design. These are pieces across
+                    drawing, animation, interactive visuals, and graphic design.
+                </p>
+
+                <div class="filters" role="group" aria-label="Filter artwork">
+                    <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button class="filter" type="button" data-filter="misc" aria-pressed="false">Coursework</button>
+                    <button class="filter" type="button" data-filter="touchdesigner"
+                        aria-pressed="false">TouchDesigner</button>
+                    <button class="filter" type="button" data-filter="graphics" aria-pressed="false">Graphics</button>
+                </div>
+
+                <!-- Each tile: data-category decides which filter shows it ("all" = only under All).
+                     data-type / data-src / data-title fill the lightbox. -->
+                <ul class="art-grid">
+                    <li data-category="misc">
+                        <button class="art-tile" type="button" data-lightbox data-type="video"
+                            data-src="assets/images/old-portfolio/ARTT 110 Final copy.mp4"
+                            data-title="Hand-drawn headphones animation (pencil)">
+                            <video muted loop playsinline autoplay preload="metadata"
+                                src="assets/images/old-portfolio/ARTT 110 Final copy.mp4"></video>
+                            <span class="art-tile__label">Hand-drawn headphones animation (pencil)</span>
+                        </button>
+                    </li>
+                    <li data-category="touchdesigner">
+                        <button class="art-tile" type="button" data-lightbox data-type="video"
+                            data-src="assets/touchdesigner/pulse.mp4" data-title="Pulse-sensor activated animation">
+                            <video muted loop playsinline autoplay preload="metadata"
+                                src="assets/touchdesigner/pulse.mp4"></video>
+                            <span class="art-tile__label">Pulse-sensor activated animation</span>
+                        </button>
+                    </li>
+                    <li data-category="touchdesigner">
+                        <button class="art-tile" type="button" data-lightbox data-type="video"
+                            data-src="assets/touchdesigner/blood.mp4" data-title="Into the Veins">
+                            <video muted loop playsinline autoplay preload="metadata"
+                                src="assets/touchdesigner/blood.mp4"></video>
+                            <span class="art-tile__label">Into the Veins</span>
+                        </button>
+                    </li>
+                    <li data-category="misc">
+                        <button class="art-tile" type="button" data-lightbox data-type="youtube"
+                            data-youtube-id="TxKyq2n_x-o" data-title="Telekinesis: Give Me a Hand">
+                            <img src="https://img.youtube.com/vi/TxKyq2n_x-o/hqdefault.jpg"
+                                alt="Telekinesis VR project" loading="lazy">
+                            <span class="art-tile__label">Telekinesis: Give Me a Hand</span>
+                        </button>
+                    </li>
+                    <li data-category="misc">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/old-portfolio/Self Portrait.jpeg"
+                            data-title="Self-portrait drawing (pencil)">
+                            <img src="assets/images/old-portfolio/Self Portrait.jpeg" alt="Self-portrait drawing"
+                                loading="lazy">
+                            <span class="art-tile__label">Self-portrait drawing (pencil)</span>
+                        </button>
+                    </li>
+                    <li data-category="all">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/old-portfolio/Quick Animation.gif" data-title="Pig animation">
+                            <img src="assets/images/old-portfolio/Quick Animation.gif" alt="Pig animation"
+                                loading="lazy">
+                            <span class="art-tile__label">Pig animation</span>
+                        </button>
+                    </li>
+                    <li data-category="misc">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/old-portfolio/Surrealist.jpeg"
+                            data-title="Surrealist drawing (Photoshop)">
+                            <img src="assets/images/old-portfolio/Surrealist.jpeg" alt="Surrealist drawing"
+                                loading="lazy">
+                            <span class="art-tile__label">Surrealist (Photoshop)</span>
+                        </button>
+                    </li>
+                    <li data-category="all">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/old-portfolio/pig.JPEG" data-title="Pig drawing">
+                            <img src="assets/images/old-portfolio/pig.JPEG" alt="Pig drawing" loading="lazy">
+                            <span class="art-tile__label">Pig drawing</span>
+                        </button>
+                    </li>
+                    <li data-category="touchdesigner">
+                        <button class="art-tile" type="button" data-lightbox data-type="video"
+                            data-src="assets/touchdesigner/ninjago.mp4" data-title="3D tech fantasy animation">
+                            <video muted loop playsinline autoplay preload="metadata"
+                                src="assets/touchdesigner/ninjago.mp4"></video>
+                            <span class="art-tile__label">3D tech fantasy animation</span>
+                        </button>
+                    </li>
+                    <li data-category="misc">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/old-portfolio/ARTT110 Reduction.jpg"
+                            data-title="Reduction drawing (charcoal)">
+                            <img src="assets/images/old-portfolio/ARTT110 Reduction.jpg" alt="Reduction drawing"
+                                loading="lazy">
+                            <span class="art-tile__label">Reduction drawing (charcoal)</span>
+                        </button>
+                    </li>
+                    <li data-category="touchdesigner">
+                        <button class="art-tile" type="button" data-lightbox data-type="video"
+                            data-src="assets/touchdesigner/dancing.mp4" data-title="Cube animation">
+                            <video muted loop playsinline autoplay preload="metadata"
+                                src="assets/touchdesigner/dancing.mp4"></video>
+                            <span class="art-tile__label">Cube animation</span>
+                        </button>
+                    </li>
+                    <li data-category="misc">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/old-portfolio/Fruits.JPG"
+                            data-title="Fruit still life (oil pastel)">
+                            <img src="assets/images/old-portfolio/Fruits.JPG" alt="Fruit still life (oil pastel)"
+                                loading="lazy">
+                            <span class="art-tile__label">Fruit still life (oil pastel)</span>
+                        </button>
+                    </li>
+                    <!-- <li data-category="graphics">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/graphic1.png" data-title="AWC Grind Night">
+                            <img src="assets/images/graphic1.png" alt="AWC Grind Night" loading="lazy">
+                            <span class="art-tile__label">AWC Grind Night</span>
+                        </button>
+                    </li>
+                    <li data-category="graphics">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/graphic2.png" data-title="AWC Merch Design">
+                            <img src="assets/images/graphic2.png" alt="AWC Merch Design" loading="lazy">
+                            <span class="art-tile__label">AWC Merch Design</span>
+                        </button>
+                    </li>
+                    <li data-category="graphics">
+                        <button class="art-tile" type="button" data-lightbox data-type="image"
+                            data-src="assets/images/graphic3.png" data-title="Join AWC Flyer">
+                            <img src="assets/images/graphic3.png" alt="Join AWC Flyer" loading="lazy">
+                            <span class="art-tile__label">Join AWC Flyer</span>
+                        </button>
+                    </li> -->
+                </ul>
+            </section>
+
+            <footer class="footer">
+                <p>© 2026 Zoya Rahman · Last updated December 2026</p>
+            </footer>
+        </main>
+
+        <!-- ============ SECTION NAV (right column; top bar on small screens) ============ -->
+        <nav class="page-nav" aria-label="Sections">
+            <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#news">News</a></li>
+                <li><a href="index.html#publications">Publications</a></li>
+                <li><a href="index.html#research">Research</a></li>
+                <li><a href="index.html#service">Teaching &amp; Service</a></li>
+                <li><a href="index.html#honors">Honors</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="creative.html" aria-current="page">Creative Work</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Lightbox -->
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxTitle">
+        <div class="lightbox__bar">
+            <h2 class="lightbox__title" id="lightboxTitle"></h2>
+            <button class="lightbox__close" type="button">Close</button>
+        </div>
+        <div class="lightbox__body" id="lightboxBody"></div>
+    </dialog>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
