@@ -370,6 +370,17 @@ a:hover { color: var(--rose); }
 .section-title + .subsection-title { margin-top: 0; }
 .entry__body p strong { font-weight: 600; }
 
-/* titles that link to a project page: look like a title, underline on hover */
-.entry__title a, .pub__title a { color: inherit; text-decoration: none; }
-.entry__title a:hover, .pub__title a:hover { color: var(--rose); text-decoration: underline; }
+/* Links inside titles (project pages, lab and organization websites):
+   forest green with a mustard underline so they read as clickable; rose on hover. */
+.entry__title a, .pub__title a, .title-link {
+    color: var(--forest);
+    text-decoration: underline;
+    text-decoration-color: var(--mustard);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.22em;
+    transition: color 0.15s, text-decoration-color 0.15s;
+}
+.entry__title a:hover, .pub__title a:hover, .title-link:hover {
+    color: var(--rose);
+    text-decoration-color: var(--rose);
+}
